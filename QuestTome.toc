@@ -1,0 +1,15 @@
+## Interface: 11508
+## Title: QuestTome |cffd4a017– Das Questbuch|r
+## Notes: Dein Questlog als abgegriffenes Abenteurer-Tagebuch. /qt für Optionen.
+## Author: Du & Claude
+## Version: 1.2.1
+## SavedVariables: QuestTomeDB
+## SavedVariablesPerCharacter: QuestTomeCharDB
+## IconTexture: Interface\QuestFrame\UI-QuestLog-BookIcon
+
+locale.lua
+compat.lua
+core.lua
+book.lua
+list.lua
+detail.lua
